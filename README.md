@@ -4,6 +4,14 @@
 
 ## 安装与使用
 
+**[打开安装页，添加到 VCC ↗](https://gcnwm.github.io/AvatarPoseLibrary/)**
+
+确认添加源后，在项目的 Manage Packages 中安装 **AvatarPoseLibrary Folder Import**。请同时保留原版 APL 和它的依赖。
+
+手动订阅地址：`https://github.com/gcnwm/AvatarPoseLibrary/releases/latest/download/index.json`
+
+### 本地安装
+
 1. 在 Unity 2022.3 的 VRChat Avatar 工程里安装 [AvatarPoseLibrary](https://github.com/HhotateA/AvatarPoseLibrary) 1.2.44 和它的依赖。
 2. 将发布 ZIP 解压到工程的 `Packages/com.gcnwm.apl-folder-import/`，确保该目录下直接有 package.json。开发时也可以在 Unity Package Manager 里选择 Add package from disk，打开本仓库的 `package/package.json`。
 3. 选中挂有 AvatarPoseLibrary 的场景对象，展开组件。将一个或多个 Project 文件夹拖到 Inspector 顶部的 APL 区域。也可在目标组件的右键菜单选 **Import Pose Folder**，适用于同一对象挂了多个库的情况。

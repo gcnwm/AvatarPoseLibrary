@@ -30,6 +30,7 @@ namespace Gcnwm.AplFolderImport
 
             var area = EditorGUILayout.GetControlRect(false, 36);
             GUI.Box(area, "APL  ·  拖入 Project 文件夹创建姿势组（含子目录）", EditorStyles.helpBox);
+            if (GUILayout.Button("MA 整组预览…")) GroupPreview.Open(library);
             var e = Event.current;
             if (!area.Contains(e.mousePosition) ||
                 (e.type != EventType.DragUpdated && e.type != EventType.DragPerform)) return;

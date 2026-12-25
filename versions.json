@@ -1,0 +1,17 @@
+{
+  "1.0.0": {
+    "name": "com.gcnwm.apl-folder-import",
+    "displayName": "AvatarPoseLibrary Folder Import",
+    "version": "1.0.0",
+    "unity": "2022.3",
+    "description": "Drop Project folders onto the Inspector to create AvatarPoseLibrary categories.",
+    "author": {
+      "name": "gcnwm"
+    },
+    "vpmDependencies": {
+      "com.hhotatea.avatar-pose-library": ">=1.2.44 <2.0.0"
+    },
+    "url": "https://github.com/gcnwm/AvatarPoseLibrary/releases/download/v1.0.0/com.gcnwm.apl-folder-import-1.0.0.zip",
+    "zipSHA256": "c90e663a63e9515ab6bbc7651a5727a8094b9923d3c006c34d1689a452ef563a"
+  }
+}

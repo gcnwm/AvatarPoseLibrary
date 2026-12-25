@@ -17,10 +17,16 @@ try {
 } finally { $archive.Dispose() }
 $pkg | Add-Member url "$base/download/v$v/$file"
 $pkg | Add-Member zipSHA256 (Get-FileHash $zip).Hash.ToLowerInvariant()
+$versions = @{ $v = $pkg }
+$previous = Get-Content "$PSScriptRoot/versions.json" -Raw | ConvertFrom-Json -AsHashtable
+foreach ($version in $previous.Keys) {
+    if ($version -eq $v) { throw "Version $v already released" }
+    $versions[$version] = $previous[$version]
+}
 [ordered]@{
     name = 'gcnwm AvatarPoseLibrary Extensions'
     id = 'com.gcnwm.apl-repo'
     url = "$base/latest/download/index.json"
-    packages = @{ $id = @{ versions = @{ $v = $pkg } } }
+    packages = @{ $id = @{ versions = $versions } }
 } | ConvertTo-Json -Depth 10 | Set-Content "$out/index.json" -Encoding utf8NoBOM
 Get-FileHash $zip
